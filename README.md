@@ -3,11 +3,6 @@
 Algorithm Design & Analysis project
 Problem statement: [docs/PROBLEM.md](docs/PROBLEM.md) · Source: https://optimise.esa.int/challenge/spoc-4-luna-tomato-advertising/About
 
-<!-- vsi:status:start -->
-**Progress / Progresi:** `██████████████░░ 85%  (18/21)`  
-**Next step / Hapi i radhës:** Official packages installed (heyoka) and the target Morse signal generated
-<!-- vsi:status:end -->
-
 ## Quick start
 ```
 python tasks.py start     # everything at once: data, tests, baseline, charts, report, progress
