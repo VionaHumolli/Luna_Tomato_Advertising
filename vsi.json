@@ -1,0 +1,19 @@
+{
+  "slug": "luna-tomato-advertising",
+  "title": "Luna Tomato Advertising",
+  "kind": "esa",
+  "source": "https://optimise.esa.int/challenge/spoc-4-luna-tomato-advertising/About",
+  "summary": "Select orbits and phases for spacecraft whose lunar occultations reproduce a Morse-code signal (MSE <= 0.05) with as few spacecraft as possible.",
+  "challenge_id": "spoc-4-luna-tomato-advertising",
+  "problem_ids": [
+    "tie-breaker"
+  ],
+  "udp": {
+    "tie-breaker": "https://api.optimize.esa.int/media/problems/spoc-4-luna-tomato-advertising-tie-breaker-1774861966944.py"
+  },
+  "requires": [
+    "numpy",
+    "heyoka",
+    "matplotlib"
+  ]
+}
